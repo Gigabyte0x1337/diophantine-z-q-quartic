@@ -1,0 +1,4 @@
+* text=auto eol=lf
+source.json -text
+upstream.txt -text
+quartic.txt -text
